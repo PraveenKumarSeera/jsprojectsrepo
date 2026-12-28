@@ -360,44 +360,4 @@ function displayUser(name = "Guest", city = "Unknown") {
 displayUser("Rahul", "Hyderabad");
 displayUser();
 
-// ==========================================
-// 22. STRING ADVANCED METHODS
-// ==========================================
 
-let sentence = "Learn JavaScript Programming";
-
-console.log(sentence.startsWith("Learn"));
-console.log(sentence.endsWith("Programming"));
-console.log(sentence.split(" "));
-console.log(sentence.charAt(0));
-console.log(sentence.repeat(2));
-
-// ==========================================
-// 23. BITWISE OPERATORS
-// ==========================================
-
-console.log(5 & 1);
-console.log(5 | 1);
-console.log(5 ^ 1);
-console.log(5 << 1);
-console.log(5 >> 1);
-
-// ==========================================
-// 24. OPTIONAL CHAINING
-// ==========================================
-
-let profile = {
-    name: "Rahul",
-    skills: {
-        language: "JavaScript"
-    }
-};
-
-console.log(profile.skills?.language);
-console.log(profile.address?.city);
-
-// ==========================================
-// 25. FINAL OUTPUT
-// ==========================================
-
-console.log("JavaScript Part 2 Completed!");
